@@ -1,0 +1,7 @@
+{
+  "name": "RawDrop - Fast Raw Endpoint Generator",
+  "description": "A developer-focused tool to quickly upload files and generate persistent raw endpoints. Features AI-powered file analysis and a sleek, high-performance interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
